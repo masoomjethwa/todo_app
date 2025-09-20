@@ -1,0 +1,4 @@
+This is a file
+THe is a text file
+File contains strings
+strings has characters
